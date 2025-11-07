@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that enables AI models to interact with Akave's S3-compatible storage. This server provides a set of tools for managing your Akave storage buckets and objects through AI models like Claude and local LLMs.
 
+<a href="https://glama.ai/mcp/servers/@akave-ai/akave-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@akave-ai/akave-mcp/badge" alt="Akave Server MCP server" />
+</a>
+
 ## What is MCP?
 
 The Model Context Protocol (MCP) is an open protocol that standardizes how applications provide context to Large Language Models (LLMs). Think of MCP like a USB-C port for AI applications - it provides a standardized way to connect AI models to different data sources and tools.
@@ -180,4 +184,4 @@ Contributions are welcome! Please feel free to submit an issue or a pull request
 
 ## Support
 
-For issues and feature requests, please create an issue in the GitHub repository. 
+For issues and feature requests, please create an issue in the GitHub repository.
